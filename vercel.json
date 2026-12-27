@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "api/config.js", "use": "@vercel/node" },
+    { "src": "index.html", "use": "@vercel/static" },
+    { "src": "phone.html", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/api/config.js", "dest": "/api/config.js" },
+    { "src": "/phone.html", "dest": "/phone.html" },
+    { "src": "/", "dest": "/index.html" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}
